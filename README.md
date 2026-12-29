@@ -71,8 +71,6 @@ The goal is to demonstrate practical data analysis skills, from data validation 
 
 ## Visualizations
 
-All charts are available in the `visualizations/` directory.
-
 ### Revenue by Branch
 ![Revenue by Branch](visualizations/revenue_by_branch.png)
 
@@ -93,7 +91,6 @@ All charts are available in the `visualizations/` directory.
 
 ### Additional Visualizations
 
-Other charts include:
 - Gross profit by branch
 - Profit margin by branch
 - Profit margin by product line
@@ -145,19 +142,19 @@ Project03_Supermarket_Sales_Analysis/
 1. Clone this repository:
 
    ```bash
-   git clone YOUR_REPOSITORY_URL
+   git clone https://github.com/dingrinzauhpan/supermarket-sales-analysis-2026.git
    ```
 
-2. Open the project directory:
+2. Navigate into the repository:
 
    ```bash
-   cd Project03_Supermarket_Sales_Analysis
+   cd supermarket-sales-analysis-2026
    ```
 
-3. Install the required libraries:
+3. Install dependencies:
 
    ```bash
-   pip install pandas numpy matplotlib seaborn jupyter
+   pip install -r requirements.txt
    ```
 
 4. Launch Jupyter Notebook:
